@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+    --color-jatm-primary: #66fecb;
+    --color-jatm-primary-light: #a2ffee;
+    --color-jatm-primary-dark: #32c89f;
+    --color-jatm-secondary: #48a482;
+    --color-jatm-secondary-light: #7cccbc;
+    --color-jatm-secondary-dark: #1c7a6a;
+    --color-jatm-accent: #00ffaa;
+}
+
